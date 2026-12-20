@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AUREVÉL — The Art of Rare Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fbefc6"/>
+        <stop offset=".22" stop-color="#cfae65"/>
+        <stop offset=".5" stop-color="#85642b"/>
+        <stop offset=".72" stop-color="#ecd592"/>
+        <stop offset="1" stop-color="#6b4f20"/>
+      </lineargradient>
+      <radialGradient id="gv" cx=".5" cy=".3" r=".8">
+        <stop offset="0" stop-color="#fff" stop-opacity=".38"/>
+        <stop offset=".6" stop-color="#fff" stop-opacity="0"/>
+        <stop offset="1" stop-color="#000" stop-opacity=".42"/>
+      </radialgradient>
+      <symbol id="emc" viewBox="0 0 100 140">
+        <path d="M22 4H78L96 22V118L78 136H22L4 118V22Z" fill="var(--g2)"/>
+        <g stroke="#fff" stroke-opacity=".45" stroke-width=".6">
+          <path d="M22 4L78 4L70 16L30 16Z" fill="#fff" fill-opacity="0.4"/>
+          <path d="M78 4L96 22L84 30L70 16Z" fill="var(--g1)" fill-opacity="0.45"/>
+          <path d="M96 22L96 118L84 110L84 30Z" fill="var(--g3)" fill-opacity="0.45"/>
+          <path d="M96 118L78 136L70 124L84 110Z" fill="#000" fill-opacity="0.25"/>
+          <path d="M78 136L22 136L30 124L70 124Z" fill="var(--g3)" fill-opacity="0.55"/>
+          <path d="M22 136L4 118L16 110L30 124Z" fill="#000" fill-opacity="0.2"/>
+          <path d="M4 118L4 22L16 30L16 110Z" fill="var(--g1)" fill-opacity="0.4"/>
+          <path d="M4 22L22 4L30 16L16 30Z" fill="#fff" fill-opacity="0.25"/>
+          <path d="M30 16L70 16L84 30L84 110L70 124L30 124L16 110L16 30Z" fill="var(--g1)" fill-opacity="0.3"/>
+          <path d="M36 30L64 30L72 38L72 102L64 110L36 110L28 102L28 38Z" fill="var(--g3)" fill-opacity="0.4"/>
+          <path d="M40 42L60 42L60 98L40 98Z" fill="#fff" fill-opacity="0.45"/>
+        </g>
+        <path d="M22 4H78L96 22V118L78 136H22L4 118V22Z" fill="url(#gv)"/>
+        <path d="M30 20l3-9 3 9 9 3-9 3-3 9-3-9-9-3z" fill="#fff" opacity=".9"/>
+      </symbol>
+      <symbol id="rnd" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="46" fill="var(--g2)"/>
+        <g stroke="#fff" stroke-opacity=".5" stroke-width=".4">
+          <path d="M50.0 24.0L32.8 8.4L50.0 5.0L67.2 8.4Z" fill="#000" fill-opacity="0.2"/>
+          <path d="M50.0 24.0L68.4 31.6L67.2 8.4Z" fill="var(--g1)" fill-opacity="0.4"/>
+          <path d="M45.0 38.0L55.0 38.0L50.0 24.0Z" fill="#fff" fill-opacity="0.3"/>
+          <path d="M68.4 31.6L67.2 8.4L81.8 18.2L91.6 32.8Z" fill="#fff" fill-opacity="0.24"/>
+          <path d="M68.4 31.6L76.0 50.0L91.6 32.8Z" fill="var(--g3)" fill-opacity="0.4"/>
+          <path d="M55.0 38.0L62.0 45.0L68.4 31.6Z" fill="#fff" fill-opacity="0.3"/>
+          <path d="M76.0 50.0L91.6 32.8L95.0 50.0L91.6 67.2Z" fill="#000" fill-opacity="0.2"/>
+          <path d="M76.0 50.0L68.4 68.4L91.6 67.2Z" fill="var(--g1)" fill-opacity="0.4"/>
+          <path d="M62.0 45.0L62.0 55.0L76.0 50.0Z" fill="#fff" fill-opacity="0.3"/>
+          <path d="M68.4 68.4L91.6 67.2L81.8 81.8L67.2 91.6Z" fill="#fff" fill-opacity="0.24"/>
+          <path d="M68.4 68.4L50.0 76.0L67.2 91.6Z" fill="var(--g3)" fill-opacity="0.4"/>
+          <path d="M62.0 55.0L55.0 62.0L68.4 68.4Z" fill="#fff" fill-opacity="0.3"/>
+          <path d="M50.0 76.0L67.2 91.6L50.0 95.0L32.8 91.6Z" fill="#000" fill-opacity="0.2"/>
+          <path d="M50.0 76.0L31.6 68.4L32.8 91.6Z" fill="var(--g1)" fill-opacity="0.4"/>
+          <path d="M55.0 62.0L45.0 62.0L50.0 76.0Z" fill="#fff" fill-opacity="0.3"/>
+          <path d="M31.6 68.4L32.8 91.6L18.2 81.8L8.4 67.2Z" fill="#fff" fill-opacity="0.24"/>
+          <path d="M31.6 68.4L24.0 50.0L8.4 67.2Z" fill="var(--g3)" fill-opacity="0.4"/>
+          <path d="M45.0 62.0L38.0 55.0L31.6 68.4Z" fill="#fff" fill-opacity="0.3"/>
+          <path d="M24.0 50.0L8.4 67.2L5.0 50.0L8.4 32.8Z" fill="#000" fill-opacity="0.2"/>
+          <path d="M24.0 50.0L31.6 31.6L8.4 32.8Z" fill="var(--g1)" fill-opacity="0.4"/>
+          <path d="M38.0 55.0L38.0 45.0L24.0 50.0Z" fill="#fff" fill-opacity="0.3"/>
+          <path d="M31.6 31.6L8.4 32.8L18.2 18.2L32.8 8.4Z" fill="#fff" fill-opacity="0.24"/>
+          <path d="M31.6 31.6L50.0 24.0L32.8 8.4Z" fill="var(--g3)" fill-opacity="0.4"/>
+          <path d="M38.0 45.0L45.0 38.0L31.6 31.6Z" fill="#fff" fill-opacity="0.3"/>
+          <path d="M55.0 38.0L62.0 45.0L62.0 55.0L55.0 62.0L45.0 62.0L38.0 55.0L38.0 45.0L45.0 38.0Z" fill="#fff" fill-opacity="0.55"/>
+        </g>
+        <circle cx="50" cy="50" r="46" fill="url(#gv)"/>
+        <circle cx="50" cy="50" r="46" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/>
+        <path d="M34 26l2-6 2 6 6 2-6 2-2 6-2-6-6-2z" fill="#fff" opacity=".9"/>
+      </symbol>
+      <symbol id="rg" viewBox="0 0 200 200">
+        <circle cx="100" cy="132" r="56" fill="none" stroke="url(#gold)" stroke-width="11"/>
+        <circle cx="100" cy="132" r="49" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
+        <path d="M58 108A56 56 0 0 1 86 82" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2.500" stroke-linecap="round"/>
+        <path d="M78 62L122 62L112 80H88Z" fill="url(#gold)"/>
+        <path d="M70 40Q64 62 80 70M130 40Q136 62 120 70" fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+        <use href="#rnd" x="66" y="4" width="68" height="68"/>
+      </symbol>
+      <linearGradient id="goldU" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="200" y2="200">
+        <stop offset="0" stop-color="#fbefc6"/>
+        <stop offset=".25" stop-color="#cfae65"/>
+        <stop offset=".5" stop-color="#85642b"/>
+        <stop offset=".75" stop-color="#ecd592"/>
+        <stop offset="1" stop-color="#7a5a26"/>
+      </lineargradient>
+      <radialGradient id="sh">
+        <stop offset="0" stop-color="#000" stop-opacity=".6"/>
+        <stop offset="1" stop-color="#000" stop-opacity="0"/>
+      </radialgradient>
+      <symbol id="r2" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <circle cx="100" cy="134" r="52" fill="none" stroke="url(#goldU)" stroke-width="11"/>
+        <circle cx="100" cy="134" r="45.5" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="2"/>
+        <use href="#rnd" x="80.0" y="40.0" width="40" height="40.0"/>
+        <use href="#rnd" x="123.5" y="54.5" width="11" height="11.0"/>
+        <use href="#rnd" x="118.0" y="71.5" width="11" height="11.0"/>
+        <use href="#rnd" x="103.5" y="82.1" width="11" height="11.0"/>
+        <use href="#rnd" x="85.5" y="82.1" width="11" height="11.0"/>
+        <use href="#rnd" x="71.0" y="71.5" width="11" height="11.0"/>
+        <use href="#rnd" x="65.5" y="54.5" width="11" height="11.0"/>
+        <use href="#rnd" x="71.0" y="37.5" width="11" height="11.0"/>
+        <use href="#rnd" x="85.5" y="26.9" width="11" height="11.0"/>
+        <use href="#rnd" x="103.5" y="26.9" width="11" height="11.0"/>
+        <use href="#rnd" x="118.0" y="37.5" width="11" height="11.0"/>
+      </symbol>
+      <symbol id="r3" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <circle cx="100" cy="134" r="52" fill="none" stroke="url(#goldU)" stroke-width="11"/>
+        <circle cx="100" cy="134" r="45.5" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="2"/>
+        <use href="#rnd" x="78.0" y="44.0" width="44" height="44.0"/>
+        <use href="#rnd" x="49.0" y="63.0" width="26" height="26.0"/>
+        <use href="#rnd" x="125.0" y="63.0" width="26" height="26.0"/>
+      </symbol>
+      <symbol id="r4" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <circle cx="100" cy="128" r="50" fill="none" stroke="url(#goldU)" stroke-width="9"/>
+        <circle cx="100" cy="128" r="43.5" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="2"/>
+        <use href="#rnd" x="142.5" y="120.5" width="15" height="15.0"/>
+        <use href="#rnd" x="138.2" y="140.8" width="15" height="15.0"/>
+        <use href="#rnd" x="126.0" y="157.7" width="15" height="15.0"/>
+        <use href="#rnd" x="108.0" y="168.1" width="15" height="15.0"/>
+        <use href="#rnd" x="87.3" y="170.2" width="15" height="15.0"/>
+        <use href="#rnd" x="67.5" y="163.8" width="15" height="15.0"/>
+        <use href="#rnd" x="52.0" y="149.9" width="15" height="15.0"/>
+        <use href="#rnd" x="43.6" y="130.9" width="15" height="15.0"/>
+        <use href="#rnd" x="43.6" y="110.1" width="15" height="15.0"/>
+        <use href="#rnd" x="52.0" y="91.1" width="15" height="15.0"/>
+        <use href="#rnd" x="67.5" y="77.2" width="15" height="15.0"/>
+        <use href="#rnd" x="87.3" y="70.8" width="15" height="15.0"/>
+        <use href="#rnd" x="108.0" y="72.9" width="15" height="15.0"/>
+        <use href="#rnd" x="126.0" y="83.3" width="15" height="15.0"/>
+        <use href="#rnd" x="138.2" y="100.2" width="15" height="15.0"/>
+      </symbol>
+      <symbol id="r5" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <circle cx="100" cy="134" r="52" fill="none" stroke="url(#goldU)" stroke-width="11"/>
+        <circle cx="100" cy="134" r="45.5" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="2"/>
+        <path d="M70 90L130 90L118 112H82Z" fill="none" stroke="url(#goldU)" stroke-width="4" stroke-linecap="round" />
+        <use href="#emc" x="68.0" y="19.2" width="64" height="89.6"/>
+        <use href="#rnd" x="50.0" y="84.0" width="16" height="16.0"/>
+        <use href="#rnd" x="134.0" y="84.0" width="16" height="16.0"/>
+      </symbol>
+      <symbol id="n1" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <path d="M24 24Q100 200 176 24" fill="none" stroke="url(#goldU)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="5 2.2"/>
+        <circle cx="100" cy="116" r="6" fill="none" stroke="url(#goldU)" stroke-width="3"/>
+        <path d="M72 134L128 134L100 184Z" fill="none" stroke="url(#goldU)" stroke-width="4" stroke-linecap="round" />
+        <use href="#emc" x="85.0" y="125.0" width="30" height="42.0"/>
+      </symbol>
+      <symbol id="n2" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <path d="M24 24Q100 200 176 24" fill="none" stroke="url(#goldU)" stroke-width="3" stroke-linecap="round" />
+        <use href="#rnd" x="30.7" y="45.0" width="11.847009496127729" height="11.8"/>
+        <use href="#rnd" x="42.1" y="65.6" width="14.5" height="14.5"/>
+        <use href="#rnd" x="53.6" y="81.6" width="16.77817459305202" height="16.8"/>
+        <use href="#rnd" x="65.4" y="93.0" width="18.526279441628823" height="18.5"/>
+        <use href="#rnd" x="77.5" y="99.7" width="19.62518408917975" height="19.6"/>
+        <use href="#rnd" x="90.0" y="102.0" width="20.0" height="20.0"/>
+        <use href="#rnd" x="102.9" y="99.7" width="19.62518408917975" height="19.6"/>
+        <use href="#rnd" x="116.1" y="93.0" width="18.526279441628827" height="18.5"/>
+        <use href="#rnd" x="129.6" y="81.6" width="16.77817459305202" height="16.8"/>
+        <use href="#rnd" x="143.4" y="65.6" width="14.5" height="14.5"/>
+        <use href="#rnd" x="157.4" y="45.0" width="11.84700949612773" height="11.8"/>
+      </symbol>
+      <symbol id="n3" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <path d="M34 40Q100 120 166 40" fill="none" stroke="url(#goldU)" stroke-width="9" stroke-linecap="round" />
+        <use href="#rnd" x="41.2" y="48.4" width="12" height="12.0"/>
+        <use href="#rnd" x="54.4" y="59.6" width="12" height="12.0"/>
+        <use href="#rnd" x="67.6" y="67.6" width="12" height="12.0"/>
+        <use href="#rnd" x="80.8" y="72.4" width="12" height="12.0"/>
+        <use href="#rnd" x="94.0" y="74.0" width="12" height="12.0"/>
+        <use href="#rnd" x="107.2" y="72.4" width="12" height="12.0"/>
+        <use href="#rnd" x="120.4" y="67.6" width="12" height="12.0"/>
+        <use href="#rnd" x="133.6" y="59.6" width="12" height="12.0"/>
+        <use href="#rnd" x="146.8" y="48.4" width="12" height="12.0"/>
+        <use href="#rnd" x="89.0" y="75.0" width="22" height="22.0"/>
+      </symbol>
+      <symbol id="n4" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <path d="M30 20Q100 150 100 112" fill="none" stroke="url(#goldU)" stroke-width="3" stroke-linecap="round" />
+        <path d="M170 20Q100 150 100 112" fill="none" stroke="url(#goldU)" stroke-width="3" stroke-linecap="round" />
+        <path d="M100 112V158" fill="none" stroke="url(#goldU)" stroke-width="3" stroke-linecap="round" />
+        <use href="#emc" x="87.0" y="153.8" width="26" height="36.4"/>
+        <use href="#rnd" x="94.0" y="108.0" width="12" height="12.0"/>
+      </symbol>
+      <symbol id="n5" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <path d="M24 24Q100 130 176 24" fill="none" stroke="url(#goldU)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="4 2"/>
+        <use href="#rnd" x="70.7" y="67.1" width="8" height="8.0"/>
+        <use href="#rnd" x="96.0" y="73.0" width="8" height="8.0"/>
+        <use href="#rnd" x="121.3" y="67.1" width="8" height="8.0"/>
+        <path d="M24 24Q100 170 176 24" fill="none" stroke="url(#goldU)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="4 2"/>
+        <use href="#rnd" x="70.7" y="84.9" width="8" height="8.0"/>
+        <use href="#rnd" x="96.0" y="93.0" width="8" height="8.0"/>
+        <use href="#rnd" x="121.3" y="84.9" width="8" height="8.0"/>
+        <path d="M24 24Q100 210 176 24" fill="none" stroke="url(#goldU)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="4 2"/>
+        <use href="#rnd" x="70.7" y="102.7" width="8" height="8.0"/>
+        <use href="#rnd" x="96.0" y="113.0" width="8" height="8.0"/>
+        <use href="#rnd" x="121.3" y="102.7" width="8" height="8.0"/>
+      </symbol>
+      <symbol id="b1" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <g transform="rotate(-18 100 100)">
+          <ellipse cx="100" cy="100" rx="78" ry="34" fill="none" stroke="url(#goldU)" stroke-width="14" />
+          <ellipse cx="100" cy="100" rx="70" ry="28.500" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="2"/>
+        </g>
+      </symbol>
+      <symbol id="b2" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <g transform="rotate(-18 100 100)">
+          <ellipse cx="100" cy="100" rx="78" ry="34" fill="none" stroke="url(#goldU)" stroke-width="14" />
+          <ellipse cx="100" cy="100" rx="70" ry="28.500" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="2"/>
+        </g>
+        <use href="#rnd" x="158.3" y="90.3" width="17" height="17.0"/>
+        <use href="#rnd" x="135.6" y="108.7" width="17" height="17.0"/>
+        <use href="#rnd" x="98.5" y="120.3" width="24" height="24.0"/>
+        <use href="#rnd" x="66.0" y="131.4" width="17" height="17.0"/>
+        <use href="#rnd" x="36.8" y="129.8" width="17" height="17.0"/>
+      </symbol>
+      <symbol id="b3" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <g transform="rotate(-18 100 100)">
+          <ellipse cx="100" cy="100" rx="78" ry="34" fill="none" stroke="url(#goldU)" stroke-width="8" />
+          <ellipse cx="100" cy="100" rx="70" ry="28.500" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="2"/>
+        </g>
+        <use href="#rnd" x="168.9" y="75.9" width="12" height="12.0"/>
+        <use href="#rnd" x="167.3" y="82.4" width="12" height="12.0"/>
+        <use href="#rnd" x="163.5" y="89.3" width="12" height="12.0"/>
+        <use href="#rnd" x="157.6" y="96.3" width="12" height="12.0"/>
+        <use href="#rnd" x="149.7" y="103.3" width="12" height="12.0"/>
+        <use href="#rnd" x="140.2" y="110.0" width="12" height="12.0"/>
+        <use href="#rnd" x="129.2" y="116.1" width="12" height="12.0"/>
+        <use href="#rnd" x="117.2" y="121.7" width="12" height="12.0"/>
+        <use href="#rnd" x="104.5" y="126.3" width="12" height="12.0"/>
+        <use href="#rnd" x="91.5" y="130.0" width="12" height="12.0"/>
+        <use href="#rnd" x="78.5" y="132.6" width="12" height="12.0"/>
+        <use href="#rnd" x="66.0" y="134.1" width="12" height="12.0"/>
+        <use href="#rnd" x="54.4" y="134.3" width="12" height="12.0"/>
+        <use href="#rnd" x="43.9" y="133.2" width="12" height="12.0"/>
+        <use href="#rnd" x="35.0" y="131.0" width="12" height="12.0"/>
+        <use href="#rnd" x="27.9" y="127.7" width="12" height="12.0"/>
+        <use href="#rnd" x="22.8" y="123.4" width="12" height="12.0"/>
+      </symbol>
+      <symbol id="b4" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <g transform="rotate(-18 100 100)">
+          <ellipse cx="100" cy="100" rx="78" ry="34" fill="none" stroke="url(#goldU)" stroke-width="20" pathLength="100" stroke-dasharray="84 16"/>
+          <ellipse cx="100" cy="100" rx="70" ry="28.500" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="2"/>
+        </g>
+      </symbol>
+      <symbol id="b5" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <g transform="rotate(-18 100 100)">
+          <ellipse cx="100" cy="100" rx="78" ry="34" fill="none" stroke="url(#goldU)" stroke-width="15" pathLength="100" stroke-dasharray="2.2 .8"/>
+          <ellipse cx="100" cy="100" rx="70" ry="28.500" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="2"/>
+        </g>
+      </symbol>
+      <symbol id="e1" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <circle cx="62" cy="98" r="27" fill="none" stroke="url(#goldU)" stroke-width="6"/>
+        <use href="#rnd" x="42.0" y="78.0" width="40" height="40.0"/>
+        <circle cx="138" cy="98" r="27" fill="none" stroke="url(#goldU)" stroke-width="6"/>
+        <use href="#rnd" x="118.0" y="78.0" width="40" height="40.0"/>
+      </symbol>
+      <symbol id="e2" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <use href="#rnd" x="53.0" y="27.0" width="18" height="18.0"/>
+        <path d="M62 44V66" fill="none" stroke="url(#goldU)" stroke-width="3" stroke-linecap="round" />
+        <path d="M38 72L86 72L62 118Z" fill="none" stroke="url(#goldU)" stroke-width="4" stroke-linecap="round" />
+        <use href="#emc" x="45.0" y="76.2" width="34" height="47.6"/>
+        <use href="#rnd" x="55.0" y="141.0" width="14" height="14.0"/>
+        <use href="#rnd" x="129.0" y="27.0" width="18" height="18.0"/>
+        <path d="M138 44V66" fill="none" stroke="url(#goldU)" stroke-width="3" stroke-linecap="round" />
+        <path d="M114 72L162 72L138 118Z" fill="none" stroke="url(#goldU)" stroke-width="4" stroke-linecap="round" />
+        <use href="#emc" x="121.0" y="76.2" width="34" height="47.6"/>
+        <use href="#rnd" x="131.0" y="141.0" width="14" height="14.0"/>
+      </symbol>
+      <symbol id="e3" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <circle cx="62" cy="96" r="36" fill="none" stroke="url(#goldU)" stroke-width="7"/>
+        <use href="#rnd" x="90.8" y="103.3" width="10" height="10.0"/>
+        <use href="#rnd" x="82.0" y="116.9" width="10" height="10.0"/>
+        <use href="#rnd" x="68.1" y="125.2" width="10" height="10.0"/>
+        <use href="#rnd" x="52.0" y="126.6" width="10" height="10.0"/>
+        <use href="#rnd" x="36.9" y="120.8" width="10" height="10.0"/>
+        <use href="#rnd" x="25.8" y="109.0" width="10" height="10.0"/>
+        <circle cx="138" cy="96" r="36" fill="none" stroke="url(#goldU)" stroke-width="7"/>
+        <use href="#rnd" x="166.8" y="103.3" width="10" height="10.0"/>
+        <use href="#rnd" x="158.0" y="116.9" width="10" height="10.0"/>
+        <use href="#rnd" x="144.1" y="125.2" width="10" height="10.0"/>
+        <use href="#rnd" x="128.0" y="126.6" width="10" height="10.0"/>
+        <use href="#rnd" x="112.9" y="120.8" width="10" height="10.0"/>
+        <use href="#rnd" x="101.8" y="109.0" width="10" height="10.0"/>
+      </symbol>
+      <symbol id="e4" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <use href="#rnd" x="52.0" y="20.0" width="20" height="20.0"/>
+        <path d="M62 40V54" fill="none" stroke="url(#goldU)" stroke-width="3" stroke-linecap="round" />
+        <path d="M62 54L36 98M62 54V108M62 54L88 98" fill="none" stroke="url(#goldU)" stroke-width="2.4" stroke-linecap="round" />
+        <use href="#rnd" x="28.0" y="96.0" width="16" height="16.0"/>
+        <use href="#emc" x="52.0" y="102.0" width="20" height="28.0"/>
+        <use href="#rnd" x="80.0" y="96.0" width="16" height="16.0"/>
+        <use href="#rnd" x="56.0" y="156.0" width="12" height="12.0"/>
+        <use href="#rnd" x="128.0" y="20.0" width="20" height="20.0"/>
+        <path d="M138 40V54" fill="none" stroke="url(#goldU)" stroke-width="3" stroke-linecap="round" />
+        <path d="M138 54L112 98M138 54V108M138 54L164 98" fill="none" stroke="url(#goldU)" stroke-width="2.4" stroke-linecap="round" />
+        <use href="#rnd" x="104.0" y="96.0" width="16" height="16.0"/>
+        <use href="#emc" x="128.0" y="102.0" width="20" height="28.0"/>
+        <use href="#rnd" x="156.0" y="96.0" width="16" height="16.0"/>
+        <use href="#rnd" x="132.0" y="156.0" width="12" height="12.0"/>
+      </symbol>
+      <symbol id="e5" viewBox="0 0 200 200">
+        <ellipse cx="100" cy="190" rx="58" ry="5" fill="url(#sh)"/>
+        <path d="M44 30Q88 80 52 160" fill="none" stroke="url(#goldU)" stroke-width="5" stroke-linecap="round" />
+        <use href="#rnd" x="49.9" y="41.0" width="13" height="13.0"/>
+        <use href="#rnd" x="56.4" y="58.7" width="16" height="16.0"/>
+        <use href="#rnd" x="63.0" y="82.5" width="10" height="10.0"/>
+        <use href="#rnd" x="60.6" y="103.5" width="13" height="13.0"/>
+        <use href="#rnd" x="53.8" y="126.2" width="16" height="16.0"/>
+        <path d="M156 30Q112 80 148 160" fill="none" stroke="url(#goldU)" stroke-width="5" stroke-linecap="round" />
+        <use href="#rnd" x="137.1" y="41.0" width="13" height="13.0"/>
+        <use href="#rnd" x="127.6" y="58.7" width="16" height="16.0"/>
+        <use href="#rnd" x="127.0" y="82.5" width="10" height="10.0"/>
+        <use href="#rnd" x="126.4" y="103.5" width="13" height="13.0"/>
+        <use href="#rnd" x="130.2" y="126.2" width="16" height="16.0"/>
+      </symbol>
+    </defs>
+  </svg>
+  <div class="cur gem-emerald" id="cur" aria-hidden="true">
+    <svg viewBox="0 0 24 30">
+      <polygon points="6,1 18,1 23,6 23,24 18,29 6,29 1,24 1,6" fill="var(--g2)" stroke="var(--g1)" stroke-width="1.4"/>
+      <polygon points="8,7 16,7 18,9 18,21 16,23 8,23 6,21 6,9" fill="none" stroke="var(--g1)" stroke-opacity=".6" stroke-width=".8"/>
+    </svg>
+  </div>
+  <header>
+    <div class="bar">
+      <a class="logo" href="#top">AUREVÉL</a>
+      <nav id="nv" aria-label="Primary">
+        <a href="#top">Home</a>
+        <a href="#s-rings">Rings</a>
+        <a href="#s-necklaces">Necklaces</a>
+        <a href="#s-bangles">Bangles</a>
+        <a href="#s-earrings">Earrings</a>
+        <a href="#story">Our Story</a>
+      </nav>
+      <button class="bag" id="bag">Bag <span id="bn">0</span></button>
+      <button class="burger" id="bg" aria-label="Open menu" aria-expanded="false" aria-controls="nv">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="stick">
+        <h1>AUREVÉL</h1>
+        <div class="carousel" id="car">
+          <div class="pl p12" style="--i:0">
+            <span>Plate I</span>
+          </div>
+          <div class="pl p6" style="--i:1">
+            <span>Plate II</span>
+          </div>
+          <div class="pl p19" style="--i:2">
+            <span>Plate III</span>
+          </div>
+          <div class="pl p5" style="--i:3">
+            <span>Plate IV</span>
+          </div>
+          <div class="pl p11" style="--i:4">
+            <span>Plate V</span>
+          </div>
+          <div class="pl p8" style="--i:5">
+            <span>Plate VI</span>
+          </div>
+          <div class="pl p1" style="--i:6">
+            <span>Plate VII</span>
+          </div>
+          <div class="pl p3" style="--i:7">
+            <span>Plate VIII</span>
+          </div>
+        </div>
+        <div class="pend p4" aria-hidden="true"></div>
+        <p class="tag">The Art of Rare Beauty.</p>
+        <div class="scr">Move your cursor to explore</div>
+      </div>
+    </section>
+    <section class="atelier" id="atelier">
+      <div class="astick">
+        <p class="eb">The Atelier</p>
+        <h2>Gold, turning in the light.</h2>
+        <div class="rings" id="rings">
+          <div class="spin s1">
+            <i class="p3"></i>
+          </div>
+          <div class="spin s2">
+            <i class="p6"></i>
+          </div>
+          <div class="spin s3">
+            <i class="p15"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="sec dark" id="s-rings">
+      <div class="sh rv">
+        <div>
+          <p class="e">01 · Rings</p>
+          <h2>Rings</h2>
+          <p class="sub">Ordered by stone: ruby, emerald, sapphire, diamond, amethyst.</p>
+        </div>
+        <div class="ctl">
+          <button class="ar" data-d="-1" aria-label="Previous Rings">←</button>
+          <button class="ar" data-d="1" aria-label="Next Rings">→</button>
+        </div>
+      </div>
+      <div class="rail" tabindex="0" aria-label="Rings, scroll sideways">
+        <article class="pc ph" data-k="rings0">
+          <i class="im p3"></i>
+          <b class="no">Ruby · 01</b>
+          <h3>Rubis Ovale</h3>
+          <p>18k gold · Oval ruby</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€27,400</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="rings1">
+          <i class="im p15"></i>
+          <b class="no">Emerald · 02</b>
+          <h3>Émeraude Infinie</h3>
+          <p>18k gold · Oval emerald, pavé</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€16,300</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="rings2">
+          <i class="im p6"></i>
+          <b class="no">Sapphire · 03</b>
+          <h3>Saphir Halo</h3>
+          <p>White gold · Diamond halo</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€46,900</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="rings3">
+          <i class="im p10"></i>
+          <b class="no">Sapphire · 04</b>
+          <h3>Arlequin Band</h3>
+          <p>Platinum · Sapphire and diamond</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€12,900</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="rings4">
+          <i class="im p9"></i>
+          <b class="no">Diamond · 05</b>
+          <h3>Cinq Étoiles</h3>
+          <p>Platinum · Round brilliant</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€52,800</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="rings5">
+          <i class="im p14"></i>
+          <b class="no">Amethyst · 06</b>
+          <h3>Améthyste Entrelacée</h3>
+          <p>18k gold · Round amethyst</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€5,600</span>
+          </div>
+        </article>
+      </div>
+      <div class="pb">
+        <i></i>
+      </div>
+    </section>
+    <section class="sec light" id="s-necklaces">
+      <div class="sh rv">
+        <div>
+          <p class="e">02 · Necklaces</p>
+          <h2>Necklaces</h2>
+          <p class="sub">Pendants and rivières, in the same order of stones.</p>
+        </div>
+        <div class="ctl">
+          <button class="ar" data-d="-1" aria-label="Previous Necklaces">←</button>
+          <button class="ar" data-d="1" aria-label="Next Necklaces">→</button>
+        </div>
+      </div>
+      <div class="rail" tabindex="0" aria-label="Necklaces, scroll sideways">
+        <article class="pc ph" data-k="necklaces0">
+          <i class="im p11"></i>
+          <b class="no">Ruby · 01</b>
+          <h3>Goutte Rubis</h3>
+          <p>Platinum · Pear ruby, diamond halo</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€41,200</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="necklaces1">
+          <i class="im p4"></i>
+          <b class="no">Emerald · 02</b>
+          <h3>Laurier Émeraude</h3>
+          <p>Rose gold · Oval emerald</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€38,500</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="necklaces2">
+          <i class="im p18"></i>
+          <b class="no">Sapphire · 03</b>
+          <h3>Ciel Pendeloque</h3>
+          <p>Rose gold · Pear drop</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€9,700</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="necklaces3">
+          <i class="im p19"></i>
+          <b class="no">Diamond · 04</b>
+          <h3>Rivière Impériale</h3>
+          <p>Platinum · Pear diamond drop</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€186,000</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="necklaces4">
+          <i class="im p17"></i>
+          <b class="no">Amethyst · 05</b>
+          <h3>Améthyste Pendant</h3>
+          <p>18k gold · Oval amethyst</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€4,800</span>
+          </div>
+        </article>
+      </div>
+      <div class="pb">
+        <i></i>
+      </div>
+    </section>
+    <section class="sec teal" id="s-bangles">
+      <div class="sh rv">
+        <div>
+          <p class="e">03 · Bangles</p>
+          <h2>Bangles</h2>
+          <p class="sub">Bangles and cuffs for the wrist.</p>
+        </div>
+        <div class="ctl">
+          <button class="ar" data-d="-1" aria-label="Previous Bangles">←</button>
+          <button class="ar" data-d="1" aria-label="Next Bangles">→</button>
+        </div>
+      </div>
+      <div class="rail" tabindex="0" aria-label="Bangles, scroll sideways">
+        <article class="pc ph" data-k="bangles0">
+          <i class="im p1"></i>
+          <b class="no">Ruby · 01</b>
+          <h3>Rubis Jonc</h3>
+          <p>18k gold · Round rubies</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€32,600</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="bangles1">
+          <i class="im p5"></i>
+          <b class="no">Emerald · 02</b>
+          <h3>Jardin d’Émeraudes</h3>
+          <p>18k gold · Emeralds and diamonds</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€64,500</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="bangles2">
+          <i class="im p2"></i>
+          <b class="no">Diamond · 03</b>
+          <h3>Laurier Rose</h3>
+          <p>Rose gold · Pavé leaf pair</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€7,800</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="bangles3">
+          <i class="im p13"></i>
+          <b class="no">Amethyst · 04</b>
+          <h3>Zigzag Améthyste</h3>
+          <p>18k gold · Baguette amethyst</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€6,900</span>
+          </div>
+        </article>
+      </div>
+      <div class="pb">
+        <i></i>
+      </div>
+    </section>
+    <section class="sec dark" id="s-earrings">
+      <div class="sh rv">
+        <div>
+          <p class="e">04 · Earrings</p>
+          <h2>Earrings</h2>
+          <p class="sub">Drops and huggies, from fire to frost.</p>
+        </div>
+        <div class="ctl">
+          <button class="ar" data-d="-1" aria-label="Previous Earrings">←</button>
+          <button class="ar" data-d="1" aria-label="Next Earrings">→</button>
+        </div>
+      </div>
+      <div class="rail" tabindex="0" aria-label="Earrings, scroll sideways">
+        <article class="pc ph" data-k="earrings0">
+          <i class="im p12"></i>
+          <b class="no">Ruby · 01</b>
+          <h3>Rubis Gouttes</h3>
+          <p>18k gold · Pear ruby, halo</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€29,400</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="earrings1">
+          <i class="im p8"></i>
+          <b class="no">Emerald · 02</b>
+          <h3>Émeraude Pendants</h3>
+          <p>18k gold · Emerald cut, halo</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€48,700</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="earrings2">
+          <i class="im p7"></i>
+          <b class="no">Diamond · 03</b>
+          <h3>Créoles Éclat</h3>
+          <p>18k gold · Round brilliants</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€15,800</span>
+          </div>
+        </article>
+        <article class="pc ph" data-k="earrings3">
+          <i class="im p16"></i>
+          <b class="no">Amethyst · 04</b>
+          <h3>Améthyste Cascade</h3>
+          <p>18k gold · Pear amethyst</p>
+          <div class="pills">
+            <button class="add">Add to cart</button>
+            <span>€7,200</span>
+          </div>
+        </article>
+      </div>
+      <div class="pb">
+        <i></i>
+      </div>
+    </section>
+    <section class="story" id="story">
+      <i class="sbg p19"></i>
+      <p class="e">Our Story</p>
+      <h2>Beyond beauty, into eternity</h2>
+      <p>AUREVÉL began with a single stone and a refusal to hurry. Every jewel is chosen for rarity, shaped by one master jeweller, and made to outlast the hands that wear it.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="fg">
+      <div>
+        <span class="logo">AUREVÉL</span>
+        <p class="t">The Art of Rare Beauty.</p>
+      </div>
+      <div>
+        <form class="nl" id="nf" novalidate>
+          <label class="sr" for="ne" style="position:absolute;left:-9999px">Email</label>
+          <input id="ne" type="email" placeholder="Your email address" autocomplete="email">
+          <button>Subscribe</button>
+        </form>
+        <p id="nm" role="status"></p>
+      </div>
+    </div>
+    <p class="leg">© 2026 AUREVÉL · Paris · Geneva · Dubai<br>Product photography: reference images collected from Pinterest for an academic project. All rights belong to their respective owners.</p>
+  </footer>
+  <div class="ov" id="ov"></div>
+  <aside class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="ct" aria-hidden="true">
+    <div class="ch">
+      <h2 id="ct">Your Bag</h2>
+      <button class="x" id="cx" aria-label="Close bag">✕</button>
+    </div>
+    <ul id="cl"></ul>
+    <div class="cf">
+      <div class="tot">
+        <span>Subtotal</span>
+        <b id="sub">€0</b>
+      </div>
+      <button class="co" id="co">Checkout</button>
+      <button class="clr" id="clr">Clear bag</button>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
